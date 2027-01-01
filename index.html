@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools Hub — MD. Ashraful Islam</title>
+  <meta name="description" content="A growing hub of small AI/ML tools, built a little every day throughout 2027.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="greeting">আসসালামু আলাইকুম</p>
+    <h1>AI Tools Hub</h1>
+    <p class="subtitle">ছোট ছোট AI/ML tool-এর একটা বড় ঘর — প্রতিদিন একটু একটু করে বড় হচ্ছে, পুরো ২০২৭ জুড়ে।</p>
+    <p class="builder">তৈরি করছেন <strong>MD. Ashraful Islam</strong> · Full-stack ও Machine Learning শিক্ষার্থী · Mymensingh, Bangladesh</p>
+  </header>
+
+  <main>
+    <section class="tool" id="sentiment-tool">
+      <h2>🙂 বাংলা Sentiment Check</h2>
+      <p>একটা বাক্য লিখুন — ইতিবাচক, নেতিবাচক, নাকি নিরপেক্ষ শোনাচ্ছে, বলে দিচ্ছি।</p>
+      <label for="sentiment-input">আপনার বাক্য</label>
+      <textarea id="sentiment-input" rows="3" placeholder="যেমন: আজকের দিনটা খুব সুন্দর, আমি অনেক খুশি!"></textarea>
+      <button id="sentiment-button" type="button">Check করুন</button>
+      <p id="sentiment-result" class="result" aria-live="polite"></p>
+    </section>
+
+    <section class="coming">
+      <h2>শীঘ্রই আসছে</h2>
+      <ul>
+        <li>Spam message ধরা</li>
+        <li>দাম prediction</li>
+        <li>আরো অনেক tool, প্রতিদিনের commit-এ একটু একটু করে</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>প্রতিদিনের অগ্রগতি: <a href="DEVLOG.md">DEVLOG.md</a> · <a href="https://github.com/ashraful770">GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
